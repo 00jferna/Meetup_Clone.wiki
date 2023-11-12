@@ -1,5 +1,3 @@
 ## Database Schema Design
 
-![meetup-dbdiagram]
-
-[meetup-dbdiagram]: ./assets/meetup_dbdiagram.png
+![Alt text](../../authenticate-me/assets/meetup_dbdiagram.png)
