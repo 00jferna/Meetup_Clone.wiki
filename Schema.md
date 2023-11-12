@@ -1,3 +1,3 @@
 ## Database Schema Design
 
-![Alt text](../../authenticate-me/assets/meetup_dbdiagram.png)
+/home/jessef/Study_materials/App_Academy/Projects/Meetup/authenticate-me/assets/meetup_dbdiagram.png
